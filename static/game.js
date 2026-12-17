@@ -10,6 +10,7 @@ const G = {
   item: null, round: 0, pct: 0, points: 6, interlude: 0, grace: 0, banner: '', cd: 0,
 };
 let manifest = [], queue = [], cleaner = null, img = null;
+let vacOn = false, lastPause = 0;
 let W = 1000, H = 667, mask, mctx, sharp, sctx, lastTick = 0, lastSecond = -1;
 
 /* ---------------- images ---------------- */
@@ -196,6 +197,14 @@ function frame(now) {
   } else if (G.phase === 'interlude') {
     G.interlude -= real;
     if (G.interlude <= 0) nextRound();
+  }
+  // robot vacuum sound follows the robot
+  const cleaning = G.phase === 'playing' && cleaner && cleaner.pct < CFG.fullAt;
+  if (cleaning !== vacOn) { vacOn = cleaning; cleaning ? Snd.vacStart() : Snd.vacStop(); }
+  if (cleaning) {
+    Snd.vacPitch(cleaner.pct > cleaner.seekAt ? 1.25 : 1);
+    if (cleaner.pause > 0 && lastPause <= 0) Snd.bump();
+    lastPause = cleaner.pause;
   }
   paintTimer(); paintHud();
 }

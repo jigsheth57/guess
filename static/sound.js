@@ -34,10 +34,53 @@ const Snd = (() => {
     g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + t + d);
     s.connect(f); f.connect(g); g.connect(master); s.start(c.currentTime + t);
   };
+  // ---- robot vacuum loop: motor whine + suction rush + brush hiss, faded in/out ----
+  let vac = null;
+  const vacStart = () => {
+    if (vac) return;
+    const c = ensure(), out = c.createGain();
+    out.gain.value = 0.0001; out.connect(master);
+    const len = c.sampleRate * 2, buf = c.createBuffer(1, len, c.sampleRate), d = buf.getChannelData(0);
+    let last = 0;
+    for (let i = 0; i < len; i++) { last = (last + 0.04 * (Math.random() * 2 - 1)) / 1.04; d[i] = last * 9; } // brown-ish noise
+    const src = c.createBufferSource(); src.buffer = buf; src.loop = true;
+    const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 700;
+    const rush = c.createGain(); rush.gain.value = 0.55;
+    src.connect(lp); lp.connect(rush); rush.connect(out);
+    const hs = c.createBufferSource(); hs.buffer = buf; hs.loop = true; hs.playbackRate.value = 3;
+    const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 2800; bp.Q.value = 0.7;
+    const hiss = c.createGain(); hiss.gain.value = 0.10;
+    hs.connect(bp); bp.connect(hiss); hiss.connect(out);
+    const mf = c.createBiquadFilter(); mf.type = 'lowpass'; mf.frequency.value = 900;
+    const mg = c.createGain(); mg.gain.value = 0.05; mf.connect(mg); mg.connect(out);
+    const oscs = [[118, 'sawtooth'], [177, 'square'], [236, 'sawtooth']].map(([f, t]) => {
+      const o = c.createOscillator(); o.type = t; o.frequency.value = f; o.connect(mf); o.start(); return o;
+    });
+    const lfo = c.createOscillator(), lg = c.createGain(); lfo.frequency.value = 0.35; lg.gain.value = 5;
+    lfo.connect(lg); oscs.forEach(o => lg.connect(o.frequency)); lfo.start();
+    src.start(); hs.start();
+    out.gain.exponentialRampToValueAtTime(0.5, c.currentTime + 0.6);
+    vac = { out, nodes: [src, hs, lfo, ...oscs], oscs, lp };
+  };
+  const vacStop = () => {
+    if (!vac) return;
+    const v = vac, c = ctx; vac = null;
+    v.out.gain.cancelScheduledValues(c.currentTime);
+    v.out.gain.setValueAtTime(Math.max(0.0001, v.out.gain.value), c.currentTime);
+    v.out.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + 0.35);
+    setTimeout(() => v.nodes.forEach(n => { try { n.stop(); } catch (e) {} }), 450);
+  };
+  const vacPitch = k => {           // k: 1 = cruising, >1 = hunting leftovers (motor spins up)
+    if (!vac) return;
+    vac.oscs.forEach((o, i) => o.detune.setTargetAtTime((k - 1) * 500 * (1 + i * 0.1), ctx.currentTime, 0.4));
+    vac.lp.frequency.setTargetAtTime(700 * k, ctx.currentTime, 0.4);
+  };
   const N = { C4: 261.6, E4: 329.6, G4: 392, C5: 523.3, D5: 587.3, E5: 659.3, G5: 784, A5: 880, C6: 1046.5, E6: 1318.5, G6: 1568 };
   return {
     unlock() { try { ensure(); tone(1, 0, 0.01, 'sine', 0.0002); } catch (e) {} },
     ready: () => !!ctx && ctx.state === 'running',
+    vacStart, vacStop, vacPitch,
+    bump() { if (ctx && vac) { tone(110, 0, 0.12, 'sine', 0.3, 55); noise(0, 0.08, 1500, 400, 0.12); } },
     beep(high) { tone(high ? 1046 : 660, 0, high ? 0.5 : 0.22, 'square', 0.18); },
     // "game starting" fanfare
     fanfare() {
