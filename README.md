@@ -1,7 +1,33 @@
 # Guess ?
 
-Two teams, 120 seconds, one very blurry picture. A Roborock-style robot vacuums the blur away
-to reveal the photo — guess before it's clean!
+A party game for a living room, classroom or office: **two teams race the clock to name a blurry picture
+before a robot vacuum cleans it up.**
+
+## Overview
+
+Each round shows a famous **person** (actors, Bollywood and Hollywood stars, historical and political
+figures, sports and music icons), a **place** (landmarks and wonders of the world), or a **movie**
+(poster or scene). The picture starts out very blurry in the center of the screen. A Roborock-style
+robot wanders across it like a Roomba and cleans the blur away, revealing the real photo. The more
+that's revealed, the fewer points the answer is worth, so teams have to shout early to score big.
+
+- **Two teams** (of two or more players), one **120-second** shared clock, as many rounds as fit.
+- A **host** runs the game from a phone: it shows the answer on an index card, and has buttons to
+  award the point to Team 1 or Team 2, skip, or pause.
+- The main screen is built for a **12-foot viewing distance**: huge timer, scores and picture.
+- Runs **locally** on your laptop. Nothing is hosted, and no accounts or API keys are needed.
+
+![Gameplay](docs/gameplay.png)
+
+| Lobby: host scans the QR code | Answer revealed after a correct guess |
+|---|---|
+| ![Lobby](docs/lobby.png) | ![Reveal](docs/reveal.png) |
+
+**Host's phone** (answer on an index card, tap the team that got it right):
+
+<img src="docs/host.png" alt="Host controller" width="280">
+
+## Scoring
 
 | Revealed | Points |
 |---|---|
