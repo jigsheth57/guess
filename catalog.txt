@@ -1,0 +1,427 @@
+# Catalog of things to guess. Format:  wikipedia_title | answer shown to host (optional) | hint (optional)
+# Sections start with  [person]  [place]  [movie].  Edit freely; the downloader picks from this pool.
+
+[person]
+Mahatma Gandhi||Indian independence leader
+Jawaharlal Nehru||First Prime Minister of India
+Indira Gandhi||Former Prime Minister of India
+Narendra Modi||Prime Minister of India
+B. R. Ambedkar|B. R. Ambedkar|Architect of Indian Constitution
+Subhas Chandra Bose||Netaji, freedom fighter
+Bhagat Singh||Freedom fighter
+A. P. J. Abdul Kalam||Missile Man, 11th President of India
+Vallabhbhai Patel|Sardar Vallabhbhai Patel|Iron Man of India
+Lakshmibai, Rani of Jhansi|Rani Lakshmibai|Queen of Jhansi, 1857
+Swami Vivekananda||Spiritual leader
+Rabindranath Tagore||Nobel-winning poet
+Mother Teresa||Nobel Peace Prize, Kolkata
+Abraham Lincoln||US President
+George Washington||First US President
+Winston Churchill||UK Prime Minister, WWII
+Nelson Mandela||South African president
+Martin Luther King Jr.||Civil rights leader
+Barack Obama||44th US President
+Donald Trump||US President
+Joe Biden||US President
+John F. Kennedy||35th US President
+Franklin D. Roosevelt||US President, New Deal
+Elizabeth II|Queen Elizabeth II|British monarch
+Napoleon||French emperor
+Cleopatra||Last pharaoh of Egypt
+Julius Caesar||Roman dictator
+Albert Einstein||Physicist, E = mc²
+Isaac Newton||Gravity and calculus
+Marie Curie||Radioactivity pioneer
+Leonardo da Vinci||Painter of Mona Lisa
+Che Guevara||Revolutionary
+Vladimir Putin||President of Russia
+Angela Merkel||German Chancellor
+Margaret Thatcher||UK Prime Minister
+Ronald Reagan||US President, actor
+Steve Jobs||Apple co-founder
+Bill Gates||Microsoft co-founder
+Elon Musk||Tesla and SpaceX
+Mark Zuckerberg||Facebook founder
+Wolfgang Amadeus Mozart||Composer
+Charlie Chaplin||Silent film star
+Muhammad Ali||Boxing legend
+Michael Jordan||Basketball legend
+Sachin Tendulkar||Cricket legend
+Virat Kohli||Cricketer
+MS Dhoni|MS Dhoni|Cricketer, former captain
+Rohit Sharma||Cricketer
+Kapil Dev||1983 World Cup captain
+Lionel Messi||Footballer
+Cristiano Ronaldo||Footballer
+Usain Bolt||Sprinter
+Serena Williams||Tennis champion
+Roger Federer||Tennis champion
+Michael Phelps||Swimmer
+Tiger Woods||Golfer
+Pelé||Football legend
+Diego Maradona||Football legend
+P. V. Sindhu|P. V. Sindhu|Badminton Olympian
+Neeraj Chopra||Javelin gold medallist
+Mary Kom||Boxing Olympian
+Amitabh Bachchan||Bollywood actor
+Shah Rukh Khan||Bollywood actor
+Salman Khan||Bollywood actor
+Aamir Khan||Bollywood actor
+Hrithik Roshan||Bollywood actor
+Ranveer Singh||Bollywood actor
+Ranbir Kapoor||Bollywood actor
+Akshay Kumar||Bollywood actor
+Ajay Devgn||Bollywood actor
+Dev Anand||Classic Bollywood actor
+Raj Kapoor||Showman of Bollywood
+Dilip Kumar||Classic Bollywood actor
+Rajesh Khanna||First superstar of Bollywood
+Dharmendra||Bollywood He-Man
+Anil Kapoor||Bollywood actor
+Madhuri Dixit||Bollywood actress
+Aishwarya Rai Bachchan|Aishwarya Rai|Bollywood actress
+Deepika Padukone||Bollywood actress
+Priyanka Chopra||Bollywood and Hollywood actress
+Alia Bhatt||Bollywood actress
+Katrina Kaif||Bollywood actress
+Kareena Kapoor||Bollywood actress
+Kajol||Bollywood actress
+Rani Mukerji||Bollywood actress
+Sridevi||Bollywood actress
+Hema Malini||Dream Girl of Bollywood
+Vidya Balan||Bollywood actress
+Anushka Sharma||Bollywood actress
+Irrfan Khan||Actor, Life of Pi
+Nawazuddin Siddiqui||Bollywood actor
+Rajinikanth||South Indian superstar
+Kamal Haasan||South Indian actor
+Prabhas||Baahubali star
+Allu Arjun||Pushpa star
+Lata Mangeshkar||Nightingale of India
+Kishore Kumar||Legendary singer
+Mohammed Rafi||Legendary singer
+A. R. Rahman||Oscar-winning composer
+Arijit Singh||Playback singer
+Madhubala||Classic Bollywood actress
+Nargis||Mother India actress
+Vicky Kaushal||Bollywood actor
+Kartik Aaryan||Bollywood actor
+Varun Dhawan||Bollywood actor
+Ayushmann Khurrana||Bollywood actor
+Rajkummar Rao||Bollywood actor
+Sunny Deol||Bollywood actor
+Sanjay Dutt||Bollywood actor
+Govinda (actor)|Govinda|Bollywood comedy star
+Kangana Ranaut||Bollywood actress
+Tom Cruise||Hollywood actor
+Brad Pitt||Hollywood actor
+Leonardo DiCaprio||Hollywood actor
+Johnny Depp||Jack Sparrow actor
+Robert Downey Jr.||Iron Man actor
+Chris Hemsworth||Thor actor
+Chris Evans||Captain America actor
+Scarlett Johansson||Black Widow actress
+Jennifer Lawrence||Hunger Games actress
+Angelina Jolie||Hollywood actress
+Julia Roberts||Pretty Woman actress
+Meryl Streep||Hollywood actress
+Tom Hanks||Forrest Gump actor
+Denzel Washington||Hollywood actor
+Will Smith||Hollywood actor
+Morgan Freeman||Hollywood actor
+Samuel L. Jackson||Hollywood actor
+Harrison Ford||Indiana Jones actor
+Arnold Schwarzenegger||Terminator actor
+Sylvester Stallone||Rocky actor
+Keanu Reeves||Matrix actor
+Dwayne Johnson||The Rock
+Jackie Chan||Martial arts actor
+Marilyn Monroe||Hollywood icon
+Audrey Hepburn||Breakfast at Tiffany's
+Elvis Presley||King of Rock and Roll
+Michael Jackson||King of Pop
+Beyoncé||Singer
+Taylor Swift||Singer
+Lady Gaga||Singer and actress
+Rihanna||Singer
+Robin Williams||Comedian and actor
+Jim Carrey||Comedian and actor
+Margot Robbie||Barbie actress
+Ryan Reynolds||Deadpool actor
+Hugh Jackman||Wolverine actor
+Daniel Radcliffe||Harry Potter actor
+Emma Watson||Hermione actress
+Zendaya||Actress and singer
+Tom Holland||Spider-Man actor
+Timothée Chalamet||Dune actor
+Anne Hathaway||Hollywood actress
+Natalie Portman||Hollywood actress
+Nicole Kidman||Hollywood actress
+Sandra Bullock||Hollywood actress
+Christian Bale||Batman actor
+Matt Damon||Hollywood actor
+George Clooney||Hollywood actor
+Clint Eastwood||Actor and director
+Al Pacino||Godfather actor
+Robert De Niro||Hollywood actor
+Marlon Brando||Godfather actor
+Bruce Lee||Martial arts legend
+Bruce Willis||Die Hard actor
+Jennifer Aniston||Friends actress
+Ed Sheeran||Singer
+Shakira||Singer
+Bob Marley||Reggae legend
+John Lennon||The Beatles
+Freddie Mercury||Queen frontman
+Oprah Winfrey||Talk show host
+
+[place]
+Taj Mahal||Agra, India
+Eiffel Tower||Paris, France
+Statue of Liberty||New York, USA
+Great Wall of China||China
+Colosseum||Rome, Italy
+Machu Picchu||Peru
+Giza pyramid complex|Pyramids of Giza|Egypt
+Petra||Jordan
+Christ the Redeemer (statue)|Christ the Redeemer|Rio de Janeiro, Brazil
+Sydney Opera House||Australia
+Golden Gate Bridge||San Francisco, USA
+Big Ben||London, UK
+Tower Bridge||London, UK
+Buckingham Palace||London, UK
+Stonehenge||England
+Angkor Wat||Cambodia
+Burj Khalifa||Dubai, UAE
+Mount Everest||Nepal / Tibet
+Niagara Falls||USA / Canada
+Grand Canyon||Arizona, USA
+Times Square||New York, USA
+Empire State Building||New York, USA
+Leaning Tower of Pisa||Italy
+Sagrada Família|Sagrada Família|Barcelona, Spain
+Parthenon||Athens, Greece
+Saint Basil's Cathedral||Moscow, Russia
+Neuschwanstein Castle||Germany
+Mount Fuji||Japan
+Santorini||Greece
+Venice||Italy, city of canals
+India Gate||New Delhi, India
+Gateway of India||Mumbai, India
+Red Fort||Delhi, India
+Qutb Minar||Delhi, India
+Hawa Mahal||Jaipur, India
+Amer Fort|Amber Fort|Jaipur, India
+Golden Temple|Golden Temple (Harmandir Sahib)|Amritsar, India
+Lotus Temple||New Delhi, India
+Konark Sun Temple||Odisha, India
+Meenakshi Temple||Madurai, India
+Mysore Palace||Karnataka, India
+Charminar||Hyderabad, India
+Victoria Memorial, Kolkata|Victoria Memorial|Kolkata, India
+Howrah Bridge||Kolkata, India
+Bandra–Worli Sea Link||Mumbai, India
+Jama Masjid, Delhi|Jama Masjid|Delhi, India
+Humayun's Tomb||Delhi, India
+Ajanta Caves||Maharashtra, India
+Khajuraho Group of Monuments|Khajuraho Temples|Madhya Pradesh, India
+Hampi||Karnataka, India
+Pangong Tso||Ladakh, India
+Dal Lake||Srinagar, India
+Lake Pichola||Udaipur, India
+City Palace, Udaipur|City Palace Udaipur|Rajasthan, India
+Rashtrapati Bhavan||New Delhi, India
+Statue of Unity||Gujarat, India
+Sanchi||Sanchi Stupa|Madhya Pradesh, India
+Fatehpur Sikri||Uttar Pradesh, India
+Gol Gumbaz||Bijapur, India
+Palm Jumeirah||Dubai, UAE
+Marina Bay Sands||Singapore
+Petronas Towers||Kuala Lumpur, Malaysia
+Tokyo Tower||Japan
+Forbidden City||Beijing, China
+Potala Palace||Lhasa, Tibet
+Hagia Sophia||Istanbul, Turkey
+Sultan Ahmed Mosque|Blue Mosque|Istanbul, Turkey
+Mont-Saint-Michel|Mont Saint-Michel|Normandy, France
+Louvre||Paris, France
+Arc de Triomphe||Paris, France
+Notre-Dame de Paris||Paris, France
+Brandenburg Gate||Berlin, Germany
+Alhambra||Granada, Spain
+Park Güell||Barcelona, Spain
+Edinburgh Castle||Scotland
+Tower of London||London, UK
+Westminster Abbey||London, UK
+London Eye||London, UK
+Space Needle||Seattle, USA
+Mount Rushmore||South Dakota, USA
+Hoover Dam||Nevada / Arizona, USA
+Alcatraz Island||San Francisco, USA
+White House||Washington D.C., USA
+United States Capitol|US Capitol|Washington D.C., USA
+Lincoln Memorial||Washington D.C., USA
+Brooklyn Bridge||New York, USA
+Central Park||New York, USA
+Chichen Itza||Mexico
+Iguazu Falls||Argentina / Brazil
+Victoria Falls||Zambia / Zimbabwe
+Table Mountain||Cape Town, South Africa
+Great Barrier Reef||Australia
+Uluru||Australia
+Burj Al Arab||Dubai, UAE
+Cappadocia||Turkey
+Matterhorn||Switzerland / Italy
+Dubrovnik||Croatia
+Prague Castle||Czech Republic
+Charles Bridge||Prague, Czech Republic
+Lake Louise (Alberta)|Lake Louise|Canada
+Antelope Canyon||Arizona, USA
+Mount Kilimanjaro||Tanzania
+Ha Long Bay||Vietnam
+Borobudur||Indonesia
+Bagan||Myanmar
+Moai||Easter Island, Chile
+Blue Lagoon (Iceland)|Blue Lagoon|Iceland
+Cliffs of Moher||Ireland
+Trevi Fountain||Rome, Italy
+Vatican City||St. Peter's Basilica
+Palace of Versailles||France
+Windsor Castle||England
+Mount Vesuvius||Italy
+Moscow Kremlin|Moscow Kremlin|Russia
+CN Tower||Toronto, Canada
+
+[movie]
+Sholay||Bollywood, 1975
+Dilwale Dulhania Le Jayenge||Bollywood, 1995
+Mughal-E-Azam||Bollywood, 1960
+Mother India||Bollywood, 1957
+Lagaan||Bollywood, 2001
+3 Idiots||Bollywood, 2009
+Dangal (film)|Dangal|Bollywood, 2016
+PK (film)|PK|Bollywood, 2014
+Kabhi Khushi Kabhie Gham...|Kabhi Khushi Kabhie Gham|Bollywood, 2001
+Kuch Kuch Hota Hai||Bollywood, 1998
+Kal Ho Naa Ho||Bollywood, 2003
+Devdas (2002 Hindi film)|Devdas|Bollywood, 2002
+Dil Chahta Hai||Bollywood, 2001
+Zindagi Na Milegi Dobara||Bollywood, 2011
+Gully Boy||Bollywood, 2019
+Bajrangi Bhaijaan||Bollywood, 2015
+Chennai Express||Bollywood, 2013
+Om Shanti Om||Bollywood, 2007
+Don (2006 Hindi film)|Don|Bollywood, 2006
+Dhoom 2||Bollywood, 2006
+Koi... Mil Gaya||Bollywood, 2003
+Queen (2013 film)|Queen|Bollywood, 2013
+Barfi!||Bollywood, 2012
+Taare Zameen Par||Bollywood, 2007
+Swades||Bollywood, 2004
+Rang De Basanti||Bollywood, 2006
+Munna Bhai M.B.B.S.||Bollywood, 2003
+Hum Aapke Hain Koun..!|Hum Aapke Hain Koun|Bollywood, 1994
+Baahubali: The Beginning||Telugu / Hindi, 2015
+Baahubali 2: The Conclusion||Telugu / Hindi, 2017
+RRR (film)|RRR|Telugu, 2022
+K.G.F: Chapter 2|KGF Chapter 2|Kannada, 2022
+Pushpa: The Rise||Telugu, 2021
+Jawan (film)|Jawan|Bollywood, 2023
+Pathaan (film)|Pathaan|Bollywood, 2023
+Animal (2023 Indian film)|Animal|Bollywood, 2023
+Gadar: Ek Prem Katha||Bollywood, 2001
+Andaz Apna Apna||Bollywood, 1994
+Hera Pheri (2000 film)|Hera Pheri|Bollywood, 2000
+Mr. India||Bollywood, 1987
+Kabir Singh||Bollywood, 2019
+Padmaavat||Bollywood, 2018
+Bajirao Mastani||Bollywood, 2015
+Chak De! India||Bollywood, 2007
+Jab We Met||Bollywood, 2007
+Rockstar (2011 film)|Rockstar|Bollywood, 2011
+Yeh Jawaani Hai Deewani||Bollywood, 2013
+Kahaani||Bollywood, 2012
+Drishyam (2015 film)|Drishyam|Bollywood, 2015
+Anand (1971 film)|Anand|Bollywood, 1971
+Pakeezah||Bollywood, 1972
+Deewaar||Bollywood, 1975
+Titanic (1997 film)|Titanic|Hollywood, 1997
+Avatar (2009 film)|Avatar|Hollywood, 2009
+The Godfather||Hollywood, 1972
+Jurassic Park (film)|Jurassic Park|Hollywood, 1993
+Star Wars (film)|Star Wars|Hollywood, 1977
+The Lion King||Disney, 1994
+Frozen (2013 film)|Frozen|Disney, 2013
+Toy Story||Pixar, 1995
+Finding Nemo||Pixar, 2003
+The Avengers (2012 film)|The Avengers|Marvel, 2012
+Avengers: Endgame||Marvel, 2019
+Iron Man (2008 film)|Iron Man|Marvel, 2008
+Black Panther (film)|Black Panther|Marvel, 2018
+The Dark Knight||Batman, 2008
+Inception||Christopher Nolan, 2010
+Interstellar (film)|Interstellar|Christopher Nolan, 2014
+The Matrix||Sci-fi, 1999
+Forrest Gump||Tom Hanks, 1994
+Gladiator (2000 film)|Gladiator|Russell Crowe, 2000
+Braveheart||Mel Gibson, 1995
+Casablanca (film)|Casablanca|Classic, 1942
+Gone with the Wind (film)|Gone with the Wind|Classic, 1939
+Pulp Fiction||Tarantino, 1994
+The Shawshank Redemption||Drama, 1994
+Fight Club||Brad Pitt, 1999
+Harry Potter and the Philosopher's Stone (film)|Harry Potter and the Philosopher's Stone|Fantasy, 2001
+The Lord of the Rings: The Fellowship of the Ring||Fantasy, 2001
+Spider-Man (2002 film)|Spider-Man|Marvel, 2002
+Spider-Man: No Way Home||Marvel, 2021
+Top Gun: Maverick||Tom Cruise, 2022
+Jaws (film)|Jaws|Spielberg, 1975
+E.T. the Extra-Terrestrial||Spielberg, 1982
+Back to the Future||Sci-fi, 1985
+Ghostbusters||Comedy, 1984
+Home Alone||Comedy, 1990
+Pirates of the Caribbean: The Curse of the Black Pearl||Johnny Depp, 2003
+Shrek||Animation, 2001
+The Incredibles||Pixar, 2004
+Up (2009 film)|Up|Pixar, 2009
+Coco (2017 film)|Coco|Pixar, 2017
+Inside Out (2015 film)|Inside Out|Pixar, 2015
+Moana (2016 film)|Moana|Disney, 2016
+Aladdin (1992 Disney film)|Aladdin|Disney, 1992
+Beauty and the Beast (1991 film)|Beauty and the Beast|Disney, 1991
+Mulan (1998 film)|Mulan|Disney, 1998
+The Little Mermaid (1989 film)|The Little Mermaid|Disney, 1989
+Ratatouille (film)|Ratatouille|Pixar, 2007
+WALL-E||Pixar, 2008
+Barbie (film)|Barbie|Margot Robbie, 2023
+Oppenheimer (film)|Oppenheimer|Christopher Nolan, 2023
+Dune (2021 film)|Dune|Sci-fi, 2021
+Joker (2019 film)|Joker|Joaquin Phoenix, 2019
+Parasite (2019 film)|Parasite|Korean, 2019
+La La Land||Musical, 2016
+Rocky||Sylvester Stallone, 1976
+Terminator 2: Judgment Day||Schwarzenegger, 1991
+Die Hard||Bruce Willis, 1988
+The Sound of Music (film)|The Sound of Music|Musical, 1965
+Mary Poppins (film)|Mary Poppins|Disney, 1964
+The Wizard of Oz (1939 film)|The Wizard of Oz|Classic, 1939
+Psycho (1960 film)|Psycho|Hitchcock, 1960
+Schindler's List||Spielberg, 1993
+Saving Private Ryan||Spielberg, 1998
+The Silence of the Lambs (film)|The Silence of the Lambs|Thriller, 1991
+Mad Max: Fury Road||Action, 2015
+Wonder Woman (2017 film)|Wonder Woman|DC, 2017
+Deadpool (film)|Deadpool|Marvel, 2016
+Guardians of the Galaxy (film)|Guardians of the Galaxy|Marvel, 2014
+Thor: Ragnarok||Marvel, 2017
+Skyfall||James Bond, 2012
+Casino Royale (2006 film)|Casino Royale|James Bond, 2006
+The Hunger Games (film)|The Hunger Games|Jennifer Lawrence, 2012
+Kung Fu Panda||Animation, 2008
+Despicable Me||Animation, 2010
+Cars (film)|Cars|Pixar, 2006
+Monsters, Inc.||Pixar, 2001
+The Hangover||Comedy, 2009
+Mission: Impossible (film)|Mission: Impossible|Tom Cruise, 1996
+Fast Five||Action, 2011
+Black Swan (film)|Black Swan|Natalie Portman, 2010
