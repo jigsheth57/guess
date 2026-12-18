@@ -1,6 +1,6 @@
 // Roomba-style wandering robot that "cleans" (reveals) a W x H stage.
 // Pure logic (no DOM) so it can be simulated headlessly.
-class Cleaner {
+export class Cleaner {
   constructor(W, H, opts = {}) {
     this.W = W; this.H = H;
     this.D = opts.diameter || 0.15 * Math.max(W, H); // robot diameter
@@ -79,4 +79,3 @@ class Cleaner {
     this.mark();
   }
 }
-if (typeof module !== 'undefined') module.exports = { Cleaner };

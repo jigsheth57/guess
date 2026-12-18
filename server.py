@@ -16,7 +16,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
-STATIC = ROOT / "static"
+STATIC = ROOT / "dist"   # built by: cd web && npm run build
 
 LOCK = threading.Lock()
 STATE = {"phase": "lobby"}      # last snapshot pushed by the display

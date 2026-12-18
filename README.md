@@ -38,6 +38,7 @@ that's revealed, the fewer points the answer is worth, so teams have to shout ea
 ## Run
 
 ```bash
+(cd web && npm install && npm run build)   # one-time: builds the UI into dist/
 python3 download_images.py     # one-time: downloads 240 images from Wikipedia (needs internet)
 python3 server.py              # then play offline on your LAN
 ```
@@ -64,3 +65,10 @@ avoids repeats until the pool is exhausted.
 Notes: the host phone must reach the laptop (guest/corporate Wi-Fi often blocks this; a phone
 hotspot works). Use `python3 server.py --port 9000` for another port. Images come from Wikipedia /
 Wikimedia (including non-free film posters) — for private, local play.
+
+## UI stack
+
+The UI lives in `web/` (Vite + React). Motion comes from GSAP, Lenis (host page scrolling) and
+[React Bits](https://reactbits.dev) components in `web/src/rb/` (Aurora, GradientText, StarBorder, CountUp,
+BlurText, ShinyText). `npm run build` writes to `dist/`, which `server.py` serves. For live editing run
+`python3 server.py` plus `cd web && npm run dev`.

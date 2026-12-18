@@ -1,5 +1,5 @@
 // Tiny synthesized sound kit (WebAudio) - no audio files needed, works offline.
-const Snd = (() => {
+export const Snd = (() => {
   let ctx, master;
   const ensure = () => {
     if (!ctx) {
