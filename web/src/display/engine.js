@@ -231,16 +231,14 @@ function paintHud() {
 }
 
 /* ---------------- host link ---------------- */
-let cmdSince = 0, stopped = false;
-async function pollCmds() {
-  if (stopped) return;
-  try {
-    const r = await (await fetch('/api/cmds?since=' + cmdSince)).json();
-    if (r.next < cmdSince) cmdSince = r.next;
-    else { r.cmds.forEach(command); cmdSince = r.next; }
-    ui.set({ hostOk: r.host_age !== null && r.host_age < 6 });
-  } catch (e) { /* server restarting */ }
-  setTimeout(pollCmds, 200);
+let events = null;
+/* Host commands and host-presence arrive over Server-Sent Events (EventSource auto-reconnects and
+   resumes from the last event id, so commands sent during a blip are not lost). */
+function connectEvents() {
+  events = new EventSource('/api/events?role=display');
+  events.addEventListener('cmd', e => command(JSON.parse(e.data)));
+  events.addEventListener('host', e => ui.set({ hostOk: JSON.parse(e.data).ok }));
+  events.onerror = () => ui.set({ hostOk: false });
 }
 function postState() {
   const it = G.item;
@@ -267,15 +265,13 @@ function onKey(e) {
 
 export async function init() {
   robot = $('#robot'); blur = $('#blur'); timebar = $('#timebar i'); meter = $('#meter i');
-  stopped = false;
   try { manifest = await (await fetch('/images/manifest.json')).json(); } catch (e) { manifest = []; }
   if (!manifest.length) ui.set({ empty: 'No images found — run:  python3 download_images.py' });
   const info = await (await fetch('/api/info')).json();
   let qr = '';
   try { const q = qrcode(0, 'M'); q.addData(info.host_url); q.make(); qr = q.createSvgTag({ scalable: true, margin: 1 }); } catch (e) { /* show url only */ }
   ui.set({ hostUrl: info.host_url, qr });
-  const s = await (await fetch('/api/cmds?since=0')).json(); cmdSince = s.next;
-  pollCmds();
+  connectEvents();
   const st = setInterval(postState, 250);
   const ss = setInterval(() => ui.set({ soundNeeded: !Snd.ready() }), 1000);
   const ro = new ResizeObserver(layoutStage); ro.observe($('#stageBox'));
@@ -284,7 +280,7 @@ export async function init() {
   requestAnimationFrame(t => { lastTick = t; frame(t); });
   layoutStage(); paintTimer();
   return () => {
-    stopped = true; cancelAnimationFrame(raf); clearInterval(st); clearInterval(ss); ro.disconnect();
+    events && events.close(); cancelAnimationFrame(raf); clearInterval(st); clearInterval(ss); ro.disconnect();
     ['pointerdown', 'keydown'].forEach(e => removeEventListener(e, unlock));
     removeEventListener('keydown', onKey);
   };

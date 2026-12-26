@@ -5,9 +5,9 @@ before a robot vacuum cleans it up.**
 
 ## Overview
 
-Each round shows a famous **person** (actors, Bollywood and Hollywood stars, historical and political
-figures, sports and music icons), a **place** (landmarks and wonders of the world), or a **movie**
-(poster or scene). The picture starts out very blurry in the center of the screen. A Roborock-style
+Each round shows a famous **person** (Bollywood and Hollywood stars, and Indian and American leaders,
+sports and music icons), a **place** (landmarks in India and the USA), or a **movie**
+(Bollywood, South Indian and Hollywood posters). Everything comes from India or the USA. The picture starts out very blurry in the center of the screen. A Roborock-style
 robot wanders across it like a Roomba and cleans the blur away, revealing the real photo. The more
 that's revealed, the fewer points the answer is worth, so teams have to shout early to score big.
 
@@ -27,6 +27,8 @@ that's revealed, the fewer points the answer is worth, so teams have to shout ea
 
 <img src="docs/host.png" alt="Host controller" width="280">
 
+**New here? See the [User Guide](USER_GUIDE.md)** for step-by-step install, how to play, and troubleshooting.
+
 ## Scoring
 
 | Revealed | Points |
@@ -43,7 +45,7 @@ python3 download_images.py     # one-time: downloads 240 images from Wikipedia (
 python3 server.py              # then play offline on your LAN
 ```
 
-1. Open **http://localhost:8000/** on the big screen (press `F` for fullscreen; click once to enable sound).
+1. Open **http://localhost:8080/** on the big screen (press `F` for fullscreen; click once to enable sound).
 2. The host scans the **QR code** with a phone on the same Wi-Fi. The phone shows the answer on an
    index card and has buttons: **Team ✔** (awards the current points), **Skip**, **Pause**.
 3. Tap **START GAME** (phone or TV): 3-2-1 countdown, start fanfare, 120 s clock.
@@ -53,7 +55,7 @@ Keyboard on the TV laptop: `Space` start/pause · `1` / `2` team correct · `S` 
 ## Refreshing images
 
 ```bash
-python3 download_images.py --refresh   # wipe + draw a NEW random set from catalog.txt (~400 entries)
+python3 download_images.py --refresh   # wipe + draw a NEW random set from catalog.txt (~350 India/USA entries)
 python3 download_images.py --update    # keep current images, top up with new ones
 python3 download_images.py --count 300 # change how many to keep
 ```

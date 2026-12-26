@@ -28,14 +28,16 @@ export default function Host() {
   const [s, setS] = useState(null);
   const [names, setNames] = useState({ a: 'Team 1', b: 'Team 2' });
 
+  // Display state arrives over SSE. The server re-sends it every second, so if nothing arrives for a
+  // few seconds (or the stream errors) the connection is treated as down.
   useEffect(() => {
-    let stop = false, timer;
-    const poll = async () => {
-      try { if (!stop) setS(await (await fetch('/api/state')).json()); } catch (e) { if (!stop) setS(null); }
-      if (!stop) timer = setTimeout(poll, 350);
-    };
-    poll();
-    return () => { stop = true; clearTimeout(timer); };
+    const es = new EventSource('/api/events?role=host');
+    let dead;
+    const arm = () => { clearTimeout(dead); dead = setTimeout(() => setS(null), 4000); };
+    es.addEventListener('state', e => { setS(JSON.parse(e.data)); arm(); });
+    es.onerror = () => { clearTimeout(dead); setS(null); };
+    arm();
+    return () => { clearTimeout(dead); es.close(); };
   }, []);
 
   const live = !!s && s._age !== undefined && s._age < 4;
